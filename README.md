@@ -2,7 +2,7 @@
 
 ## Sobre Mí 🎓
 
-Obtengo el bachiller en **Ingeniería de Sistemas** por la **Universidad Privada del Norte (UPN)**. Me considero una persona proactiva, orientada a la resolución de problemas y con una base sólida en el análisis y desarrollo de soluciones tecnológicas.
+**Bachiller en Ingeniería de Sistemas** por la **Universidad Privada del Norte (UPN)**. Me considero una persona proactiva, orientada a la resolución de problemas y con una base sólida en el análisis y desarrollo de soluciones tecnológicas.
 
 - 👨‍🎓 **Formación:** Egresado y Bachiller con enfoque en gestión de procesos y desarrollo de software.
 - 🚀 **Objetivo:** Busco integrarme en equipos dinámicos donde pueda aplicar mis conocimientos técnicos y seguir creciendo profesionalmente en el sector TI.
